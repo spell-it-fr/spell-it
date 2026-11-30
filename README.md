@@ -11,7 +11,7 @@ Aucun droit administrateur n'est nécessaire, et il n'y a pas de Python à insta
 Faites **`Win + R`**, collez la commande suivante, puis appuyez sur **Entrée** :
 
 ```
-powershell -ExecutionPolicy Bypass -c "irm https://github.com/mbailleux75/spell-it/releases/latest/download/install.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "irm https://github.com/spell-it-fr/spell-it/releases/latest/download/install.ps1 | iex"
 ```
 
 L'application s'installe dans `%LOCALAPPDATA%\Programs\spell-it`, ajoute ses raccourcis au menu Démarrer et au Bureau, puis démarre. Pour dicter : maintenez **`Ctrl + Win`**, parlez, relâchez.
