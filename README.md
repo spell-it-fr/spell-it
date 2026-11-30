@@ -1,4 +1,4 @@
-# whispr-npu
+# spell-it
 
 Dictée vocale **100 % locale** pour Windows 11 ARM64 (Snapdragon X Plus / X Elite) : Whisper tourne sur le **NPU Qualcomm Hexagon**. Aucune donnée n'est envoyée en ligne.
 
@@ -14,7 +14,7 @@ Faites **`Win + R`**, collez la commande suivante, puis appuyez sur **Entrée** 
 powershell -ExecutionPolicy Bypass -c "irm https://github.com/mbailleux75/spell-it/releases/latest/download/install.ps1 | iex"
 ```
 
-L'application s'installe dans `%LOCALAPPDATA%\Programs\whispr-npu`, ajoute ses raccourcis au menu Démarrer et au Bureau, puis démarre. Pour dicter : maintenez **`Ctrl + Win`**, parlez, relâchez.
+L'application s'installe dans `%LOCALAPPDATA%\Programs\spell-it`, ajoute ses raccourcis au menu Démarrer et au Bureau, puis démarre. Pour dicter : maintenez **`Ctrl + Win`**, parlez, relâchez.
 
 ## Mises à jour
 
@@ -22,4 +22,4 @@ Les mises à jour se font depuis l'application (*Réglages → Mises à jour*). 
 
 ## Désinstallation
 
-*Paramètres Windows → Applications → Applications installées → whispr-npu → Désinstaller.*
+*Paramètres Windows → Applications → Applications installées → spell-it → Désinstaller.*
