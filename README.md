@@ -27,17 +27,23 @@ avec Windows, puis télécharge le modèle de transcription au premier lancement
 
 - **Dictée partout** : dans Outlook, Word, Teams, Slack, un navigateur ou un éditeur de code. Le texte est collé
   là où se trouve le curseur, et votre presse-papiers est préservé.
-- **Deux façons de dicter** : maintenez le raccourci pour parler, ou appuyez brièvement pour dicter mains libres.
-  `Échap` annule.
-- **Texte propre** : les « euh » et les hésitations disparaissent, les auto-corrections (« non, plutôt… ») sont
-  appliquées, les listes dictées deviennent de vraies listes.
-- **Le bon ton selon l'application** : plus naturel dans une messagerie, plus soigné dans un email.
-- **Vos mots** : un dictionnaire pour les noms propres, les marques et le jargon.
-- **Multilingue** : détection automatique du français, de l'anglais et d'une dizaine d'autres langues, et
-  traduction vers l'anglais à la volée.
-- **Rapide** : environ 0,4 s pour transcrire 6 s de parole, grâce au NPU Qualcomm Hexagon.
-- **Discret** : une petite pilule à l'écran pendant la dictée, une icône dans la zone de notification, et rien
-  qui tourne au repos.
+- **Vos raccourcis** : maintenez pour parler ou appuyez brièvement pour dicter mains libres. Jusqu'à 4
+  raccourcis, clavier ou bouton de souris. `Alt + Shift + Z` recolle la dernière dictée, `Échap` annule et la
+  pilule propose de **rétablir** la dictée annulée.
+- **Texte propre** : les « euh » disparaissent, les auto-corrections sont appliquées, les listes dictées
+  deviennent de vraies listes, même collées dans Outlook ou Word.
+- **Ponctuation à la voix** : « virgule », « point d'interrogation », « à la ligne »… et « appuie sur entrée »
+  pour envoyer. Pour le code : « camel case nom utilisateur » donne `nomUtilisateur`.
+- **Le bon ton selon l'application** : naturel dans une messagerie, soigné dans un email, réglable par type
+  d'application.
+- **Vos mots** : un dictionnaire pour les noms propres et le jargon, qui apprend de vos corrections. Des
+  snippets : dites « mon adresse » et spell-it écrit l'adresse complète.
+- **Il lit l'écran** : les noms visibles dans la fenêtre active aident la transcription, sans rien enregistrer.
+- **Multilingue** : détection automatique limitée aux langues que vous parlez, et traduction vers l'anglais à
+  la volée.
+- **Historique et statistiques** : recherche dans vos dictées, mots par minute, jours de suite, temps gagné.
+- **Rapide et discret** : environ 0,4 s pour transcrire 6 s de parole grâce au NPU Qualcomm Hexagon, une petite
+  pilule sur l'écran actif, et rien qui tourne au repos.
 
 ## Configuration requise
 
